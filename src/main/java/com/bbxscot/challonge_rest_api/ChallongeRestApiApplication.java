@@ -1,0 +1,12 @@
+package com.bbxscot.challonge_rest_api;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class ChallongeRestApiApplication {
+
+	public static void main(String[] args) {
+	}
+
+}
